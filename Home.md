@@ -1,3 +1,5 @@
+## Informações Úteis
+
 ### Documentação
 A documentação de todo o projeto está no Drive do grupo: http://tiny.cc/drive_esii
 
